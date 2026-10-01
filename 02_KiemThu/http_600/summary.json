@@ -1,0 +1,148 @@
+{
+  "images": 600,
+  "http_by_group": [
+    {
+      "group": "01_khong_mo",
+      "http": "200",
+      "reason": "",
+      "count": 106
+    },
+    {
+      "group": "01_khong_mo",
+      "http": "422",
+      "reason": "Không tìm thấy mã QR.",
+      "count": 94
+    },
+    {
+      "group": "02_lanh_tinh_theo_nguon",
+      "http": "422",
+      "reason": "Mã QR không chứa liên kết HTTP hoặc HTTPS hợp lệ.",
+      "count": 147
+    },
+    {
+      "group": "02_lanh_tinh_theo_nguon",
+      "http": "200",
+      "reason": "",
+      "count": 53
+    },
+    {
+      "group": "03_tem_dan_de_mo_phong",
+      "http": "200",
+      "reason": "",
+      "count": 20
+    },
+    {
+      "group": "04_khop_thong_bao_mo_phong",
+      "http": "200",
+      "reason": "",
+      "count": 20
+    },
+    {
+      "group": "05_van_ban",
+      "http": "422",
+      "reason": "Mã QR không chứa liên kết HTTP hoặc HTTPS hợp lệ.",
+      "count": 20
+    },
+    {
+      "group": "06_wifi",
+      "http": "422",
+      "reason": "Mã QR không chứa liên kết HTTP hoặc HTTPS hợp lệ.",
+      "count": 20
+    },
+    {
+      "group": "07_lien_he",
+      "http": "422",
+      "reason": "Mã QR không chứa liên kết HTTP hoặc HTTPS hợp lệ.",
+      "count": 20
+    },
+    {
+      "group": "thuc_dia_100",
+      "http": "422",
+      "reason": "Hãy chọn ảnh chỉ có một mã QR.",
+      "count": 24
+    },
+    {
+      "group": "thuc_dia_100",
+      "http": "422",
+      "reason": "Mã QR không chứa liên kết HTTP hoặc HTTPS hợp lệ.",
+      "count": 42
+    },
+    {
+      "group": "thuc_dia_100",
+      "http": "422",
+      "reason": "Không tìm thấy mã QR.",
+      "count": 21
+    },
+    {
+      "group": "thuc_dia_100",
+      "http": "200",
+      "reason": "",
+      "count": 13
+    }
+  ],
+  "url_decode_with_reference": {
+    "correct": 159,
+    "n": 182,
+    "rate": 0.8736263736263736,
+    "wilson_95": [
+      0.8175104619691217,
+      0.9142955491715486
+    ]
+  },
+  "accuracy_by_distinct_decoded_url": {
+    "correct": 36,
+    "n": 56,
+    "rate": 0.6428571428571429,
+    "wilson_95": [
+      0.5119364571733127,
+      0.7554360729729401
+    ]
+  },
+  "sensitivity": {
+    "correct": 7,
+    "n": 8,
+    "rate": 0.875,
+    "wilson_95": [
+      0.5291051942301386,
+      0.9775830911367038
+    ]
+  },
+  "specificity": {
+    "correct": 29,
+    "n": 48,
+    "rate": 0.6041666666666666,
+    "wilson_95": [
+      0.4631015459693511,
+      0.7297937350404942
+    ]
+  },
+  "ocr": [
+    {
+      "file": "01-dung-don-vi.png",
+      "expected": "Khớp cấu hình",
+      "http": 200,
+      "actual": "Khớp cấu hình",
+      "organization": "Trường A",
+      "pass": true,
+      "seconds": 23.088
+    },
+    {
+      "file": "02-sai-don-vi.png",
+      "expected": "Đáng kiểm tra",
+      "http": 200,
+      "actual": "Đáng kiểm tra",
+      "organization": "Trường A",
+      "pass": true,
+      "seconds": 12.942
+    },
+    {
+      "file": "03-dung-doi-tac.png",
+      "expected": "Khớp cấu hình",
+      "http": 200,
+      "actual": "Khớp cấu hình",
+      "organization": "Trường A",
+      "pass": true,
+      "seconds": 12.428
+    }
+  ]
+}

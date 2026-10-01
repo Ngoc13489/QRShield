@@ -1,0 +1,36 @@
+﻿anh,dieu_kien,chu_tren_anh,ten_mien_that,dap_an,giay_anh,giay_url,url_only,url_cung_ocr,diem_url,don_vi_ocr,ly_do,nguon_diem
+01.png,rõ,TRƯỜNG A,congthongtin.truong-a.test,khớp,40.032,0.068,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+02.png,rõ,TRƯỜNG A,thanhtoan.doitac.test,khớp,23.114,0.102,lệch,khớp,55,Trường A,Tên miền của đối tác được ghi nhận,random_forest
+03.png,rõ,TRƯỜNG B,congthongtin.truong-b.test,khớp,25.946,0.115,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+04.png,rõ,TRƯỜNG A,congthongtin.truong-b.test,lệch,27.606,0.075,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+05.png,rõ,TRƯỜNG B,congthongtin.truong-a.test,lệch,25.072,0.071,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+06.png,nền màu,TRƯỜNG A,congthongtin.truong-a.test,khớp,29.427,0.08,lệch,khớp,58,Trường A,Tên miền của đơn vị,random_forest
+07.png,nền màu,TRƯỜNG A,thanhtoan.doitac.test,khớp,30.745,0.137,lệch,khớp,55,Trường A,Tên miền của đối tác được ghi nhận,random_forest
+08.png,nền màu,TRƯỜNG B,congthongtin.truong-b.test,khớp,31.206,0.114,lệch,khớp,58,Trường B,Tên miền của đơn vị,random_forest
+09.png,nền màu,TRƯỜNG A,congthongtin.truong-b.test,lệch,31.006,0.158,lệch,lệch,58,Trường A,Tên miền chưa được ghi nhận cho đơn vị này.,random_forest
+10.png,nền màu,TRƯỜNG B,congthongtin.truong-a.test,lệch,32.308,0.134,lệch,lệch,58,Trường B,Tên miền chưa được ghi nhận cho đơn vị này.,random_forest
+11.png,chữ nhỏ,TRƯỜNG A,congthongtin.truong-a.test,khớp,31.166,0.352,lệch,khớp,58,Trường A,Tên miền của đơn vị,random_forest
+12.png,chữ nhỏ,TRƯỜNG A,thanhtoan.doitac.test,khớp,33.282,0.137,lệch,chưa rõ,55,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+13.png,chữ nhỏ,TRƯỜNG B,congthongtin.truong-b.test,khớp,32.1,0.124,lệch,khớp,58,Trường B,Tên miền của đơn vị,random_forest
+14.png,chữ nhỏ,TRƯỜNG A,congthongtin.truong-b.test,lệch,32.05,0.082,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+15.png,chữ nhỏ,TRƯỜNG B,congthongtin.truong-a.test,lệch,28.835,0.107,lệch,lệch,58,Trường B,Tên miền chưa được ghi nhận cho đơn vị này.,random_forest
+16.png,thiếu sáng,TRƯỜNG A,congthongtin.truong-a.test,khớp,32.924,0.106,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+17.png,thiếu sáng,TRƯỜNG A,thanhtoan.doitac.test,khớp,31.725,0.094,lệch,chưa rõ,55,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+18.png,thiếu sáng,TRƯỜNG B,congthongtin.truong-b.test,khớp,33.113,0.083,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+19.png,thiếu sáng,TRƯỜNG A,congthongtin.truong-b.test,lệch,33.132,0.082,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+20.png,thiếu sáng,TRƯỜNG B,congthongtin.truong-a.test,lệch,31.11,0.098,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+21.png,nghiêng,TRƯỜNG A,congthongtin.truong-a.test,khớp,44.339,0.078,lệch,khớp,58,Trường A,Tên miền của đơn vị,random_forest
+22.png,nghiêng,TRƯỜNG A,thanhtoan.doitac.test,khớp,36.8,0.077,lệch,khớp,55,Trường A,Tên miền của đối tác được ghi nhận,random_forest
+23.png,nghiêng,TRƯỜNG B,congthongtin.truong-b.test,khớp,33.14,0.05,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+24.png,nghiêng,TRƯỜNG A,congthongtin.truong-b.test,lệch,36.388,0.082,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+25.png,nghiêng,TRƯỜNG B,congthongtin.truong-a.test,lệch,34.23,0.112,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+26.png,hơi mờ,TRƯỜNG A,congthongtin.truong-a.test,khớp,23.142,0.063,lệch,khớp,58,Trường A,Tên miền của đơn vị,random_forest
+27.png,hơi mờ,TRƯỜNG A,thanhtoan.doitac.test,khớp,22.555,0.106,lệch,khớp,55,Trường A,Tên miền của đối tác được ghi nhận,random_forest
+28.png,hơi mờ,TRƯỜNG B,congthongtin.truong-b.test,khớp,23.143,0.076,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+29.png,hơi mờ,TRƯỜNG A,congthongtin.truong-b.test,lệch,22.748,0.054,lệch,lệch,58,Trường A,Tên miền chưa được ghi nhận cho đơn vị này.,random_forest
+30.png,hơi mờ,TRƯỜNG B,congthongtin.truong-a.test,lệch,22.41,0.071,lệch,lệch,58,Trường B,Tên miền chưa được ghi nhận cho đơn vị này.,random_forest
+31.png,rõ,,congthongtin.truong-a.test,chưa rõ,26.846,0.145,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+32.png,rõ,TRƯỜNG C,congthongtin.truong-b.test,chưa rõ,28.875,0.091,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+33.png,rõ,"TRƯỜNG A
+TRƯỜNG B",congthongtin.truong-a.test,chưa rõ,29.629,0.086,lệch,chưa rõ,58,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest
+34.png,nền màu,THÔNG TIN SỰ KIỆN,thanhtoan.doitac.test,chưa rõ,28.845,0.078,lệch,chưa rõ,55,,Chưa nhận ra đơn vị có trong cấu hình.,random_forest

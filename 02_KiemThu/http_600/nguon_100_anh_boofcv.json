@@ -1,0 +1,1116 @@
+[
+  {
+    "file": "001_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image001.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "0f61ab89d5e5b44fe49011fdbabbcfb1dd5eb1e67e58b36f1bb774c9163d282c",
+    "annotation": "001_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "002_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image002.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "cdcb3680f1a424e569ca41201f38431d78ef6095918f93eb74467d90843ede73",
+    "annotation": "002_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "003_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image003.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "c0427da0ebcd204b9fb4084482c501cac6b7d4af7807a87d94e6f5080944ad2a",
+    "annotation": "003_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "004_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image004.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "971ab89101aa93174f9ada60aecaf9e812b4e6101e21d475e3ef306eb298972e",
+    "annotation": "004_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "005_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image005.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "79ad3e7e4756e1df9a78a4729c35743e4605eece09eaa93d948c5ed16a5d059a",
+    "annotation": "005_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "006_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image006.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "be3bddc01cc8624f2e7e4c33fc14ac3989d1a7e60f677b16004409c4d5395d3c",
+    "annotation": "006_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "007_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image007.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "b668023f7b2a8c6f2db581754d5daf77c9383e12ba769d4c752adc23a40b093b",
+    "annotation": "007_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "008_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image008.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "12d20b5139588c1f23429f936fc7d3803e4cba51af9604a36daf99285449ccdd",
+    "annotation": "008_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "009_test_anh_chenh_sang_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image009.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "8ec66908b25381c24edc5ad252c7878465ab1447907e37e356573a04b9dd5cb2",
+    "annotation": "009_test_anh_chenh_sang_noi_dung_khac.txt"
+  },
+  {
+    "file": "010_test_anh_chenh_sang_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image010.jpg",
+    "category": "brightness",
+    "decoded_types": [],
+    "sha256": "d230768e927857d0dff80b886c8b80e3e3907466daaa62db0f464dc866bf0555",
+    "annotation": "010_test_anh_chenh_sang_chua_giai_ma.txt"
+  },
+  {
+    "file": "011_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image011.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "46891901e188a1c7b218d7d79da0bb2f6c326c192ce678aad29feb2bb11b3f66",
+    "annotation": "011_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "012_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image012.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "bcb7fdb56748b0d0e8140996af11bd9e58a4569f36afcbe40e36df7b6230cc52",
+    "annotation": "012_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "013_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image013.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "a590c4101f6c4d4f659ab15afae24029eab848c9c3c6d51bce783beba7bc77da",
+    "annotation": "013_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "014_test_anh_chenh_sang_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image014.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "283b985450722cdfa6747d4ca4ff62a295b53bce128f382dbbf561439b84325e",
+    "annotation": "014_test_anh_chenh_sang_noi_dung_khac.txt"
+  },
+  {
+    "file": "015_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image015.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "bdc881dcefdd4ddeb6ac7840bf1c0975253dbae8e46fdf038417026b74c0ea34",
+    "annotation": "015_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "016_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image016.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "7b08189d8e8c8081cd863fdf9492344783d45a8573c0551e8dbf0d97dfc9d759",
+    "annotation": "016_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "017_test_anh_chenh_sang_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image017.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "01bf81f690e89c6d9103259ba263a8b9e17457f9a11ee9ecc1b6b427808858a4",
+    "annotation": "017_test_anh_chenh_sang_noi_dung_khac.txt"
+  },
+  {
+    "file": "018_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image018.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "4c417aa10c9bcf38471c351880483828febaab1e62483e68872e2d5a2bf8fb42",
+    "annotation": "018_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "019_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image019.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "2626012e9610ae84d4ef7b2169939810e0b60b1b8abe684eac1af881d91a3d97",
+    "annotation": "019_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "020_test_anh_chenh_sang_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image020.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "aba07efefd674eddad3b91976c127f1e991a8b2407a11137faff00ce4e963e16",
+    "annotation": "020_test_anh_chenh_sang_noi_dung_khac.txt"
+  },
+  {
+    "file": "021_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image021.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "aed5a8a3fed24cfe5ae2a0a10b5392d6858575b6244d1c4aca1c4c4e640c11b6",
+    "annotation": "021_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "022_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image022.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "e303acd2cf9dbe74dc4fecdc9f6bc8d5249d151546127aa30e8638cdea849631",
+    "annotation": "022_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "023_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image023.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "2791114df598ed74ef5f9d5e196d3546d651da0d14137b2e6849412a0b7155b2",
+    "annotation": "023_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "024_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image024.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "a23fd91eafbb85b9530641c14cb1779d343ba7a219ba8fe1ea620f8c29c92ff3",
+    "annotation": "024_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "025_test_anh_chenh_sang_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image025.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "41ca78bac205d4a9126f31819576f31cb0c55478cd11223433f6acc48ac162f7",
+    "annotation": "025_test_anh_chenh_sang_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "026_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image002.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "e8125cf528ca72eaac91a1c021e08dec98d8a09576a438e95ab19832eb816f19",
+    "annotation": "026_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "027_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image004.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "f7e220a804db88e7101bfd3039cd34eecbd2845fa65875a240f1922022270570",
+    "annotation": "027_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "028_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image020.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "20f2e1ffc2cf5c229141a2e571dcb4e30875583b4c14d232cd7f6d0bea95fde7",
+    "annotation": "028_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "029_test_anh_chup_gan_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image021.jpg",
+    "category": "close",
+    "decoded_types": [],
+    "sha256": "29008493024b69957d7292758d969ef13be48d3edac5d493b569f10bbd943a31",
+    "annotation": "029_test_anh_chup_gan_chua_giai_ma.txt"
+  },
+  {
+    "file": "030_test_anh_chup_gan_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image023.jpg",
+    "category": "close",
+    "decoded_types": [],
+    "sha256": "16459a940b499fcecf895df4aef99f2efea2a7186cdb404df611e1cd0b3659ec",
+    "annotation": "030_test_anh_chup_gan_chua_giai_ma.txt"
+  },
+  {
+    "file": "031_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image024.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "be694b909b536585ac44b6b884f80860ffa804d3410a3a59fcb53bed77d8d69d",
+    "annotation": "031_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "032_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image027.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "da5cd3f371ef82cd0155c613db0a7a2b3bbfd4b080abe6007a5141180f938978",
+    "annotation": "032_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "033_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image029.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "44900a78ee25d4cf4edeb7b18f6e4a02a058970fe8e321c46d4a572e99f5fbcb",
+    "annotation": "033_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "034_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image033.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "ec5fa32cc9b7bdd1fa89184057f702e15bc8b04f23fa1ea7317578071d932a74",
+    "annotation": "034_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "035_test_anh_chup_gan_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image036.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "a252441a6e5f58eac80ac2d81b20b4f7b04849d2e125f99c6ad949defdb46972",
+    "annotation": "035_test_anh_chup_gan_noi_dung_khac.txt"
+  },
+  {
+    "file": "036_test_anh_chup_gan_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image037.jpg",
+    "category": "close",
+    "decoded_types": [],
+    "sha256": "cd7dfdcbc4120e12e06488c7037439f24a04b9a94671d40f23247cbaca0e4345",
+    "annotation": "036_test_anh_chup_gan_chua_giai_ma.txt"
+  },
+  {
+    "file": "037_test_QR_tren_be_mat_cong_chua_giai_ma.png",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image001.png",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "fc37a823fe494bd6a7bf1460dfafb06a88591dea8b6e9364cbe1ff13d73d5184",
+    "annotation": "037_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "038_test_QR_tren_be_mat_cong_URL_web.png",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image002.png",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "2a2bc18a2dd2a1649832deefafeda39800ca68dca7586bbc95c99fdecc0961b6",
+    "annotation": "038_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "039_test_QR_tren_be_mat_cong_URL_web.png",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image003.png",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "e9143adc828bc63deac8d44dc3711f1cc349053844e38830290fdd2a68bd0dcd",
+    "annotation": "039_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "040_test_QR_tren_be_mat_cong_URL_web.png",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image004.png",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "4ee6f5b2cb500b0f8176095fe26d8d3f7cce15611be61d1dd2633b3d6874e4e6",
+    "annotation": "040_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "041_test_QR_tren_be_mat_cong_chua_giai_ma.png",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image005.png",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "7ae4d4bfb4a32af408230a296882c63b2b01b11826c94be9aea6fe528cd5ec37",
+    "annotation": "041_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "042_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image006.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "c4452caecdd956374958338030d020f464166a8c1bb85b88d18cb724ef1b698c",
+    "annotation": "042_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "043_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image007.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "5a442c5b4bf65cae900610af1fbc112d01cb0c3c61de636d4f33056de9462340",
+    "annotation": "043_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "044_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image008.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "7199b4696471b7e2334995cd2eb42cf94a87116b43b6de20f85564f470ceec39",
+    "annotation": "044_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "045_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image009.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "860583e37322d5b1f4f1d12018ae80d72000214a582c88d1b055b5ef10cd8983",
+    "annotation": "045_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "046_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image010.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "7cce68ca5a6f1492da132871f8c5c93bfdd324d9e38cef96901521c1cd7860bb",
+    "annotation": "046_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "047_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image011.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "1b341ff78e03941ab95f9528e9e3f1c62b7903b002de7f5a75c7430d9aa7bfe0",
+    "annotation": "047_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "048_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image012.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "64fb9b52ac1272f0d2255cabb9d93f002df9128fcef911812b29cbab90f3ae74",
+    "annotation": "048_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "049_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image013.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "35fd8c04400948fbb8c578a904516970a1787a1257bc7e65718b0a17f6ca731e",
+    "annotation": "049_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "050_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image014.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "5907b97ca3eb9e0302344bc6961c171b79fba8d5063b4cff21204775e1de9466",
+    "annotation": "050_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "051_test_QR_tren_be_mat_cong_nhieu_QR_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image015.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "a2a2a0ea2a61ec2dab4b3062890db59d85b08838bee4968cf60d61a4cfd3cb3a",
+    "annotation": "051_test_QR_tren_be_mat_cong_nhieu_QR_doc_duoc.txt"
+  },
+  {
+    "file": "052_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image016.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "a3001ed17d643f12973a98ecf343cee0371f98c77639503d55e00ac916196890",
+    "annotation": "052_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "053_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image017.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "e2a902ad6770d9e29baac278b8c39596c3d40f593d5cee4d0d1cf6e273f55501",
+    "annotation": "053_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "054_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image018.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "a42e92cf697c4ce680bf606fdb44aa6916f2f342cefa7546c7e09110e3dbe3bf",
+    "annotation": "054_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "055_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image019.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "712e05847dd72b2956a1c471079fcbaa1b4a73e37834463549e8af73f87a9a44",
+    "annotation": "055_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "056_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image020.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "de2976721116438be1ea9b26599f1162b03a86153b51274c4da83a21cd2a9ff4",
+    "annotation": "056_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "057_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image021.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "d462a77be1917fe32a0a0e09a6fadc3ff9bec9d97d51d9deca87d6c716973d4e",
+    "annotation": "057_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "058_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image022.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "acf7a33f5e39ee9e0d3d482ec05e39fbf8dd5043c2e09a972e52cc92ab47db7a",
+    "annotation": "058_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "059_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image023.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "b75d6f453272fc6889734ddbf3d00b1cc5740d01ab668ced54bdca96bd1446b9",
+    "annotation": "059_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "060_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image024.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "ab9487dfd1903b2db845ea745acf96ba77a5867062f16ba0f32e35036366e302",
+    "annotation": "060_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "061_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image025.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "85263f591ec3018a0cfe20f46fa4843f881bc02fd69a24f1d9db07409b87281e",
+    "annotation": "061_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "062_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image026.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "f51e01d5f395c201f6c47d77944331cbd5073e1e0e0952fc87bbb6d091f17c84",
+    "annotation": "062_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "063_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image027.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "89758c333a625be98e088d9c71783b61a8f7171f3bc62a6cc402819789730269",
+    "annotation": "063_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "064_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image028.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "2a8d30154e5102da274daba2e290161d4d373fbd768981dea87b604e1d270139",
+    "annotation": "064_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "065_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image029.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "3a1a2d5044e4305b481cd99fd646332728508917b5057c3f40e66be8f3ec4a74",
+    "annotation": "065_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "066_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image030.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "7767080efec9bf221173fb72ced0ee5842b278153faf4adebf7d38e3ae97325a",
+    "annotation": "066_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "067_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image031.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "c4fd3534231bc621cdd303ab7a12d008afbef50cdea65b9f364f81db57efc1da",
+    "annotation": "067_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "068_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image032.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "2572c03f0fb91e017b40b6efc46d7d60ee925b54ac30d14ba2389e5801e4901e",
+    "annotation": "068_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "069_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image033.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "5749ee5613cba312cb71416e04893817042bedd1dc4d37d711dada4ae1ecfeac",
+    "annotation": "069_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "070_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image034.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "67e41e52a5abf556a4de1c473f17cbd4dfc23bcadb0d0307ee356f04a754aef9",
+    "annotation": "070_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "071_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image035.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "68e4b623d79dbe4b97a7f04fa9c00819cc3f18be7917d068c207088b6880f347",
+    "annotation": "071_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "072_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image036.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "5c1515f8956a1421b888b048776069c78c08e0367a00ad535e045d8f5898e2b3",
+    "annotation": "072_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "073_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image037.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "f322f61502f26d1091c89eb958b159e32c3b37f3d2263ef76b640b16d45eb1f6",
+    "annotation": "073_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "074_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image038.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "9cd9c153b4a7732889c53d20c0d942752d479b16adf437dd0a4062b75ec36068",
+    "annotation": "074_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "075_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image039.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "f9342f70c9db79ab140bda14439fc8b3a39e3523efedc6840e5cfd151f34cb36",
+    "annotation": "075_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "076_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image040.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "2c8f13d627beefafaa3f9dac408e0b5487e5321abebf1b2a4dd3a7b3dab0ac2f",
+    "annotation": "076_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "077_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image041.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "ecda3393242ac899fcf58b7f4b5a10da424acf878ed126ee053bf9ea86600d61",
+    "annotation": "077_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "078_test_QR_tren_be_mat_cong_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image042.jpg",
+    "category": "curved",
+    "decoded_types": [],
+    "sha256": "2732cf7d2b23328f5704c3812184f8710683e86b920c92e40dfab743f6916507",
+    "annotation": "078_test_QR_tren_be_mat_cong_chua_giai_ma.txt"
+  },
+  {
+    "file": "079_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image043.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "f6d375e14efef3db95f798c171e52e6af206665c16d8776ed4a2ae55340cdafe",
+    "annotation": "079_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "080_test_QR_tren_be_mat_cong_noi_dung_khac.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image044.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "a72ed66929519fdd83dac30b6e9b929eebb57b10ac2a9372f1f74f585a3581b5",
+    "annotation": "080_test_QR_tren_be_mat_cong_noi_dung_khac.txt"
+  },
+  {
+    "file": "081_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image045.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "1e17e89a722bcced54d02e19549a54bca66455844c2c0f2a58d28680cc7fd49c",
+    "annotation": "081_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "082_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image046.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "0f678441092473fd5c065c4159c51b9216383b907577f07fc72cb23b7a12d3ed",
+    "annotation": "082_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "083_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image047.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "16e9e91f390f2f38cce560e35bc9a0aeb14fba87b629f1cd5adf289af7799973",
+    "annotation": "083_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "084_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image048.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "aec25b6b478b9107a3a6258ebca99b911c30eff82011713762457a2d0e1e8b94",
+    "annotation": "084_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "085_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image049.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "43deedbc046af4636f8961cc8cb7bb608add12ceaa1af398be56fdb654d6a1f8",
+    "annotation": "085_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "086_test_QR_tren_be_mat_cong_URL_web.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/curved/image050.jpg",
+    "category": "curved",
+    "decoded_types": [
+      "URL_web"
+    ],
+    "sha256": "d2e56989d108dffb632b084bacec29769225ff5b54ff070cf61cf85e13b424e1",
+    "annotation": "086_test_QR_tren_be_mat_cong_URL_web.txt"
+  },
+  {
+    "file": "087_test_brightness_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image026.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "44c8e84e38a5f6b9630e33f8d2e34fbd865aa784ece2df38d8739c45e8fca5b3",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "088_test_brightness_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image027.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "32739fc9072e1164ad357ea962ee0ce577e4b9e1743162f4dac93ff54cf5c117",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "089_test_brightness_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/brightness/image028.jpg",
+    "category": "brightness",
+    "decoded_types": [
+      "noi_dung_khac",
+      "noi_dung_khac",
+      "noi_dung_khac"
+    ],
+    "sha256": "eae575fa9634db1ba5ae47af4c89c41d4ba89998a4aea44af1465c3359e798a2",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "090_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image006.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "d0b07e64f6060c8b48ce2ea1f61f3cb77ff2ac2a9e2a237d220005a8987e2317",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "091_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image008.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "bfe2e32a9a69270d32fc77b7909d89daaa5e587ab809e6f7412667553a596932",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "092_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image009.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "242bb5e5036d8e3789d98f7db6e947eb6b20a75ff1ecdac47f5d682c1b6612f4",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "093_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image010.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "838bb733b7503077fcdc6579881501d6bed15a3d5fc27fe1d0fa83a65f079e53",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "094_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image019.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "58b374aa701de189439bdf3369b6cac3456411ea55074056eb88c89b6d987696",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "095_test_close_anh_thuc_dia_chua_giai_ma.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image022.jpg",
+    "category": "close",
+    "decoded_types": [],
+    "sha256": "7ae80e35c4bcac27d49d6acc05bd56663903d4432bd9d2f59543384a446a0aac",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "096_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image025.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "ffa1242d9b49010da21dbfe259577eb9f2b5af1d4a5af77fa275a6b2af8c98cd",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "097_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image030.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "018aa8e35b468edcbaa3f2df45f9e5061c9850c46548db89d1b417ab3d8e39cf",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "098_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image031.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "8e7821035b07694db3f55696a778e84c46583093de08cca3eef7bb923d3acad7",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "099_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image034.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "3b44eecb5f9d50f6e43a64ba27df270ddaa78cb3f192821eee60d3ef711d830c",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  },
+  {
+    "file": "100_test_close_anh_thuc_dia_doc_duoc.jpg",
+    "source": "https://boofcv.org/index.php?title=Performance:QrCode",
+    "original_path": "qrcodes/detection/close/image035.jpg",
+    "category": "close",
+    "decoded_types": [
+      "noi_dung_khac"
+    ],
+    "sha256": "b2db7b4dd15cbcf6e89546607343e0b0cc34cacae13385b584c8c365b87a2cf0",
+    "annotation": null,
+    "derivative": "JPEG chuẩn hóa để tải lên"
+  }
+]

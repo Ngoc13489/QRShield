@@ -54,6 +54,8 @@ Các địa chỉ ở trên là địa chỉ cục bộ của máy chạy dự �
 
 ## Chạy kiểm thử
 
+Xem [minh chứng kiểm thử](02_KiemThu/README.md) để đối chiếu số liệu, ảnh theo ca và nhật ký đã dùng trong báo cáo.
+
 Từ thư mục gốc, sau khi cài phụ thuộc backend:
 
 ```powershell

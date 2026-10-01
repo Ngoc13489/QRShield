@@ -1,0 +1,240 @@
+[
+  {
+    "anh": "01.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "02.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "03.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "04.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "05.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "06.png",
+    "dieu_kien": "nền màu",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "07.png",
+    "dieu_kien": "nền màu",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "08.png",
+    "dieu_kien": "nền màu",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "09.png",
+    "dieu_kien": "nền màu",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "10.png",
+    "dieu_kien": "nền màu",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "11.png",
+    "dieu_kien": "chữ nhỏ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "12.png",
+    "dieu_kien": "chữ nhỏ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "13.png",
+    "dieu_kien": "chữ nhỏ",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "14.png",
+    "dieu_kien": "chữ nhỏ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "15.png",
+    "dieu_kien": "chữ nhỏ",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "16.png",
+    "dieu_kien": "thiếu sáng",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "17.png",
+    "dieu_kien": "thiếu sáng",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "18.png",
+    "dieu_kien": "thiếu sáng",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "19.png",
+    "dieu_kien": "thiếu sáng",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "20.png",
+    "dieu_kien": "thiếu sáng",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "21.png",
+    "dieu_kien": "nghiêng",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "22.png",
+    "dieu_kien": "nghiêng",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "23.png",
+    "dieu_kien": "nghiêng",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "24.png",
+    "dieu_kien": "nghiêng",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "25.png",
+    "dieu_kien": "nghiêng",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "26.png",
+    "dieu_kien": "hơi mờ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "27.png",
+    "dieu_kien": "hơi mờ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "28.png",
+    "dieu_kien": "hơi mờ",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "khớp"
+  },
+  {
+    "anh": "29.png",
+    "dieu_kien": "hơi mờ",
+    "chu_tren_anh": "TRƯỜNG A",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "30.png",
+    "dieu_kien": "hơi mờ",
+    "chu_tren_anh": "TRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "lệch"
+  },
+  {
+    "anh": "31.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "chưa rõ"
+  },
+  {
+    "anh": "32.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG C",
+    "ten_mien_that": "congthongtin.truong-b.test",
+    "dap_an": "chưa rõ"
+  },
+  {
+    "anh": "33.png",
+    "dieu_kien": "rõ",
+    "chu_tren_anh": "TRƯỜNG A\nTRƯỜNG B",
+    "ten_mien_that": "congthongtin.truong-a.test",
+    "dap_an": "chưa rõ"
+  },
+  {
+    "anh": "34.png",
+    "dieu_kien": "nền màu",
+    "chu_tren_anh": "THÔNG TIN SỰ KIỆN",
+    "ten_mien_that": "thanhtoan.doitac.test",
+    "dap_an": "chưa rõ"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "tong_anh": 34,
+  "anh_co_dap_an_khop_lech": 30,
+  "url_only": {
+    "phat_hien_lech": 12,
+    "bao_nham_anh_khop": 18,
+    "khop_dung": 0,
+    "chua_ro_tren_anh_da_biet": 0,
+    "tu_choi_ket_luan_anh_mo_ho": 0
+  },
+  "url_cung_ocr": {
+    "phat_hien_lech": 5,
+    "bao_nham_anh_khop": 0,
+    "khop_dung": 10,
+    "chua_ro_tren_anh_da_biet": 15,
+    "tu_choi_ket_luan_anh_mo_ho": 4
+  },
+  "giay_anh_trung_vi_bo_luot_dau": 31.006
+}
