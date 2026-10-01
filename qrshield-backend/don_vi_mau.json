@@ -1,0 +1,27 @@
+{
+  "Trường Đại học Lạc Hồng": {
+    "aliases": ["Đại học Lạc Hồng", "Lạc Hồng", "LHU"],
+    "domains": {"checkin.lhu.edu.vn": "Tên miền điểm danh của Đại học Lạc Hồng.", "lhu.edu.vn": "Tên miền của trường."}
+  },
+  "Trường Đại học Phan Thiết": {
+    "aliases": ["Đại học Phan Thiết", "UPT"],
+    "domains": {"upt.edu.vn": "Tên miền của trường.", "kythuat.upt.edu.vn": "Tên miền khoa Kỹ thuật Công nghệ."}
+  },
+  "Trường Đại học Ngân hàng TP.HCM": {
+    "aliases": ["Đại học Ngân hàng", "LibHUB"],
+    "domains": {"hub.edu.vn": "Tên miền của trường.", "library.hub.edu.vn": "Tên miền thư viện của trường."}
+  },
+  "Trường A": {
+    "aliases": ["Trường A"],
+    "domains": {
+      "congthongtin.truong-a.test": "Tên miền của đơn vị",
+      "thanhtoan.doitac.test": "Tên miền của đối tác được ghi nhận"
+    }
+  },
+  "Trường B": {
+    "aliases": ["Trường B"],
+    "domains": {
+      "congthongtin.truong-b.test": "Tên miền của đơn vị"
+    }
+  }
+}

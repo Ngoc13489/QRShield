@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@media (width < 48rem) {
+  body:has(.mobile-scan-screen) {
+    overflow: hidden;
+  }
+
+  .mobile-scan-screen > * {
+    flex-shrink: 0;
+  }
+}
+
+/* The warning card and its history entry share the backend severity. */
+[data-risk="MEDIUM RISK"] {
+  --color-red-200: var(--color-yellow-200, #fef08a);
+  --color-red-400: var(--color-yellow-400, #facc15);
+  --color-red-500: var(--color-yellow-500, #eab308);
+  --color-red-950: var(--color-yellow-950, #422006);
+  --color-rose-600: var(--color-yellow-600, #ca8a04);
+  --risk-accent-rgb: 250, 204, 21;
+}
