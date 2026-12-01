@@ -26,3 +26,9 @@ Bộ 34 ảnh dùng tên miền `.test`. Chương trình thực nghiệm có th�
 ```
 
 Để chạy lại cả lô HTTP cần thư mục dữ liệu `DuAnKiemTraQR` với cấu trúc trong [hướng dẫn kiểm thử](../README.md#chạy-kiểm-thử). Hai danh mục trong thư mục này ghi nguồn, đường dẫn gốc và mã băm tương ứng để đối chiếu bộ ảnh. Lô dùng 400 mẫu có nhãn từ kho công bố, 100 mẫu mô phỏng cục bộ và 100 ảnh BoofCV. [Kho dữ liệu QR theo nhãn nguồn](https://github.com/KyleVincentPino/qr-threat-detection-dataset) · [Benchmark BoofCV](https://boofcv.org/index.php?title=Performance:QrCode)
+
+## Bộ ảnh đại diện để kiểm thử thủ công
+
+- [Ảnh tải lên](KiemThu/anh) gồm 11 ảnh theo loại, có poster thật và các ca đối chiếu tên miền.
+- [Ảnh quét camera](KiemThu/cam) gồm 10 ca từ CAM01 đến CAM10. Hiển thị ảnh trên màn hình khác hoặc in ra để quét.
+- Với ảnh có tên chứa `KHONG_MO`, dừng ở màn hình kết quả của QRShield và không mở liên kết.
