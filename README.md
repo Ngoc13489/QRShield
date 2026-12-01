@@ -2,9 +2,9 @@
 
 **Đề tài**
 
-Kiểm tra liên kết trong mã QR từ ảnh tải lên và qua camera bằng Random Forest, kết hợp OCR để đối chiếu tên miền với đơn vị trên ảnh thông báo
+Hỗ trợ nhận biết dấu hiệu lừa đảo qua mã QR bằng thị giác máy tính và phân tích liên kết
 
-[Báo cáo nghiên cứu](01_BaoCao/Kiem_tra_lien_ket_QR_bang_Random_Forest_va_OCR.docx) và [slide thuyết trình](01_BaoCao/QRShield_Thuyet_trinh_nghien_cuu_cap_nhat.pptx).
+[Báo cáo nghiên cứu](01_BaoCao/Nhan_biet_dau_hieu_lua_dao_qua_ma_QR.docx) và [slide thuyết trình](01_BaoCao/QRShield_Thuyet_trinh_nghien_cuu_cap_nhat.pptx).
 
 QRShield là nguyên mẫu hỗ trợ kiểm tra liên kết trong mã QR trước khi mở. Người dùng tải ảnh hoặc quét bằng camera để xem tên miền, mức cảnh báo và lý do. Với luồng tải ảnh, hệ thống dùng OCR để đọc chữ trên ảnh và đối chiếu tên đơn vị với danh sách tên miền đã cấu hình. Điểm rủi ro là tín hiệu sàng lọc. Người dùng quyết định có mở liên kết hay không.
 
