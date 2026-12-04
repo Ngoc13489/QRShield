@@ -4,7 +4,7 @@
 
 Hỗ trợ nhận biết dấu hiệu lừa đảo qua mã QR bằng thị giác máy tính và phân tích liên kết
 
-[Báo cáo nghiên cứu](01_BaoCao/Nhan_biet_dau_hieu_lua_dao_qua_ma_QR.docx) và [slide thuyết trình](01_BaoCao/QRShield_Thuyet_trinh_nghien_cuu_cap_nhat.pptx).
+[Báo cáo nghiên cứu](01_BaoCao/BaoCao_NCKH_Nhom09_Mau_BaiBao_AGU.docx) và [slide thuyết trình](01_BaoCao/QRShield_Thuyet_trinh_nghien_cuu_cap_nhat.pptx).
 
 QRShield là nguyên mẫu hỗ trợ kiểm tra liên kết trong mã QR trước khi mở. Người dùng tải ảnh hoặc quét bằng camera để xem tên miền, mức cảnh báo và lý do. Với luồng tải ảnh, hệ thống dùng OCR để đọc chữ trên ảnh và đối chiếu tên đơn vị với danh sách tên miền đã cấu hình. Điểm rủi ro là tín hiệu sàng lọc. Người dùng quyết định có mở liên kết hay không.
 
